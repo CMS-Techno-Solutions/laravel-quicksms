@@ -3,7 +3,7 @@
 return [
 
     // Where the gateway lives. Change it only to test against a copy of the gateway.
-    'url' => env('SMS_GATEWAY_URL', 'https://sms.cmstechnosolutions.com'),
+    'url' => env('SMS_GATEWAY_URL', 'https://quicksms.lk'),
 
     // The API key (sk_live_...) from the gateway's Developers page.
     'key' => env('SMS_GATEWAY_KEY'),

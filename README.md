@@ -5,7 +5,7 @@
 [![PHP version](https://img.shields.io/packagist/dependency-v/cmstechnosolutions/laravel-sms-gateway/php.svg)](https://packagist.org/packages/cmstechnosolutions/laravel-sms-gateway)
 [![License](https://img.shields.io/packagist/l/cmstechnosolutions/laravel-sms-gateway.svg)](LICENSE)
 
-Send SMS from a Laravel app through the [CMS Techno Solutions SMS gateway](https://sms.cmstechnosolutions.com).
+Send SMS from a Laravel app through [QuickSMS](https://quicksms.lk), the SMS gateway by CMS Techno Solutions.
 
 - Signed requests, so a stolen API key alone cannot send.
 - Safe retries: a message is never sent or charged twice.

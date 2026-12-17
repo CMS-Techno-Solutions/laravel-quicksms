@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.2 (2026-12-17)
+
+- The gateway is now QuickSMS, at https://quicksms.lk, and that is the default address.
+- **Upgrade from v0.1.0 or v0.1.1.** Their default, the old address, now only redirects, and the package does not
+  follow redirects, so sending fails. If you cannot upgrade, set `SMS_GATEWAY_URL=https://quicksms.lk`.
+
 ## v0.1.1 (2026-12-08)
 
 - Package details for Packagist: authors, support links and keywords.
