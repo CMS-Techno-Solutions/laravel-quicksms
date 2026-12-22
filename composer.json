@@ -25,10 +25,10 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/cmstechnosolutions/laravel-sms-gateway/issues",
-        "source": "https://github.com/cmstechnosolutions/laravel-sms-gateway",
-        "docs": "https://github.com/cmstechnosolutions/laravel-sms-gateway#readme",
-        "security": "https://github.com/cmstechnosolutions/laravel-sms-gateway/security/policy"
+        "issues": "https://github.com/CMS-Techno-Solutions/laravel-quicksms/issues",
+        "source": "https://github.com/CMS-Techno-Solutions/laravel-quicksms",
+        "docs": "https://github.com/CMS-Techno-Solutions/laravel-quicksms#readme",
+        "security": "https://github.com/CMS-Techno-Solutions/laravel-quicksms/security/policy"
     },
     "require": {
         "php": "^8.2",

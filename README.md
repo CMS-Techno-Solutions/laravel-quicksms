@@ -1,7 +1,7 @@
 # Laravel SMS Gateway
 
 [![Latest version](https://img.shields.io/packagist/v/cmstechnosolutions/laravel-sms-gateway.svg)](https://packagist.org/packages/cmstechnosolutions/laravel-sms-gateway)
-[![Tests](https://github.com/cmstechnosolutions/laravel-sms-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/cmstechnosolutions/laravel-sms-gateway/actions/workflows/tests.yml)
+[![Tests](https://github.com/CMS-Techno-Solutions/laravel-quicksms/actions/workflows/tests.yml/badge.svg)](https://github.com/CMS-Techno-Solutions/laravel-quicksms/actions/workflows/tests.yml)
 [![PHP version](https://img.shields.io/packagist/dependency-v/cmstechnosolutions/laravel-sms-gateway/php.svg)](https://packagist.org/packages/cmstechnosolutions/laravel-sms-gateway)
 [![License](https://img.shields.io/packagist/l/cmstechnosolutions/laravel-sms-gateway.svg)](LICENSE)
 
