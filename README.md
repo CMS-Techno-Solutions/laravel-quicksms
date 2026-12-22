@@ -50,6 +50,8 @@ $message->segments;  // how many SMS parts it takes
 $message->cost;      // credits charged
 ```
 
+Costs and balances are counted in credits, not rupees. One credit is Rs 0.01, so a message that costs 40 credits is Rs 0.40.
+
 Give your own reference to make a send safe to repeat. Sending the same reference again returns the first message and charges nothing:
 
 ```php
@@ -75,6 +77,7 @@ SmsGateway::balance();      // credits left
 |---|---|
 | `insufficient_credits` | The account has too few credits. |
 | `invalid_number` | The number is not a valid phone number. |
+| `invalid_recipients` | The list of numbers is empty, or longer than the gateway allows at once. |
 | `sender_not_approved` | The sender ID is not approved for the account. |
 | `opted_out` | The number is on the account's blocked list. |
 | `destination_not_allowed` | The account's plan does not cover this destination. |

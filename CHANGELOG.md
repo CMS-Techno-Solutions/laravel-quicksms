@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.3 (2026-12-23)
+
+- README only: says that costs and balances are in credits (one credit is Rs 0.01), and lists the `invalid_recipients` error.
+- No code changes.
+
 ## v0.1.2 (2026-12-17)
 
 - The gateway is now QuickSMS, at https://quicksms.lk, and that is the default address.
